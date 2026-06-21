@@ -1,0 +1,1237 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Power of Relevant Details — Interactive Playbook</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            400: '#34d399',
+                            500: '#10b981',
+                            600: '#059669',
+                            700: '#047857',
+                            900: '#064e3b',
+                            950: '#022c22',
+                        },
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #1e293b;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #475569;
+            border-radius: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #10b981;
+        }
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .style-3d {
+            transform-style: preserve-3d;
+        }
+        .backface-hidden {
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+        .rotate-y-180 {
+            transform: rotateY(180deg);
+        }
+    </style>
+</head>
+<body class="bg-[#0b0f19] text-slate-100 font-sans antialiased selection:bg-brand-500 selection:text-slate-900">
+
+<!-- Global Top Banner -->
+<header class="sticky top-0 z-50 bg-[#0b0f19]/90 backdrop-blur-md border-b border-slate-800/80 px-4 py-3">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+            <span class="p-2 bg-brand-500/10 rounded-lg border border-brand-500/30 text-brand-500">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                </svg>
+            </span>
+            <div>
+                <h1 class="font-extrabold text-base tracking-tight text-white uppercase">The Precision Playbook</h1>
+                <div class="text-xs text-slate-400 flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                    <span>Team Workshop & Interactive Narrative</span>
+                    <span class="text-slate-700 hidden sm:inline">•</span>
+                    <span class="text-slate-400 font-medium bg-slate-900/50 px-2 py-0.5 rounded border border-slate-850/40 text-[10px]">Made by Angelo Laino with the support of AI prompts</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick navigation anchors -->
+        <nav class="flex items-center gap-1 overflow-x-auto max-w-full pb-1 sm:pb-0 custom-scrollbar text-xs">
+            <a href="#intro" class="px-3 py-1.5 rounded-md hover:bg-slate-800 text-slate-300 transition-colors">Provocation</a>
+            <a href="#contrast" class="px-3 py-1.5 rounded-md hover:bg-slate-800 text-slate-300 transition-colors">Precision</a>
+            <a href="#iceberg" class="px-3 py-1.5 rounded-md hover:bg-slate-800 text-slate-300 transition-colors">Iceberg</a>
+            <a href="#frameworks" class="px-3 py-1.5 rounded-md hover:bg-slate-800 text-slate-300 transition-colors">Frameworks</a>
+        </nav>
+    </div>
+</header>
+
+<!-- Main Layout Grid -->
+<main class="max-w-7xl mx-auto px-4 py-8 space-y-16">
+
+    <!-- Slide 1: Hero & Opening Provocation -->
+    <section id="intro" class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 border border-slate-800 p-8 md:p-12 shadow-2xl">
+        <!-- Abstract glowing background shapes -->
+        <div class="absolute -top-12 -right-12 w-64 h-64 bg-brand-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-12 -left-12 w-48 h-48 bg-teal-500/10 rounded-full blur-2xl pointer-events-none"></div>
+
+        <div class="relative z-10 grid md:grid-cols-12 gap-8 items-center">
+            <div class="md:col-span-7 space-y-6 md:pr-6">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-500/10 border border-brand-500/30 text-brand-400 text-xs font-semibold uppercase tracking-wider">
+                    <span class="w-1.5 h-1.5 rounded-full bg-brand-400 animate-pulse"></span>
+                    Slide 1 — Opening Provocation
+                </div>
+                <h2 class="text-3xl md:text-5xl font-black text-white leading-tight">
+                    What is the true difference between knowing facts and 
+                    <span class="relative inline-block text-white">
+                        truly understanding?
+                        <span class="absolute left-0 bottom-0.5 w-full h-1 bg-brand-500 rounded-full"></span>
+                    </span>
+                </h2>
+                <p class="text-slate-300 text-base md:text-lg leading-relaxed">
+                    Most people believe that becoming an expert or detail-oriented professional means accumulating vast quantities of information. In reality, it is the exact opposite.
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <button onclick="revealProvocation()" id="btn-reveal" class="px-6 py-3 rounded-xl bg-brand-500 hover:bg-brand-400 text-slate-900 font-bold transition-all transform hover:-translate-y-0.5 shadow-lg shadow-brand-500/20">
+                        Reveal the Difference
+                    </button>
+                </div>
+            </div>
+
+            <div class="md:col-span-5 flex flex-col justify-center">
+                <!-- Interactive Flip Card Container -->
+                <div class="perspective-1000 h-[280px] w-full">
+                    <div id="provocation-card" class="relative w-full h-full duration-700 transform style-3d rounded-2xl cursor-pointer" onclick="revealProvocation()">
+                        <!-- Front Face (Standard Answers) -->
+                        <div class="absolute inset-0 w-full h-full bg-slate-900 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between backface-hidden shadow-xl z-20">
+                            <div>
+                                <span class="text-xs text-brand-400 font-mono">POPULAR ANSWERS</span>
+                                <h3 class="text-xl font-bold mt-2 text-slate-200">How do most people define expertise?</h3>
+                            </div>
+                            <div class="grid grid-cols-3 gap-2">
+                                <div class="p-3 rounded-lg bg-slate-800/80 border border-slate-700 text-center">
+                                    <span class="block text-xl">⏳</span>
+                                    <span class="text-xs text-slate-300 font-medium">Experience</span>
+                                </div>
+                                <div class="p-3 rounded-lg bg-slate-800/80 border border-slate-700 text-center">
+                                    <span class="block text-xl">🎓</span>
+                                    <span class="text-xs text-slate-300 font-medium">Expertise</span>
+                                </div>
+                                <div class="p-3 rounded-lg bg-slate-800/80 border border-slate-700 text-center">
+                                    <span class="block text-xl">💼</span>
+                                    <span class="text-xs text-slate-300 font-medium">Competence</span>
+                                </div>
+                            </div>
+                            <div class="text-center text-xs text-brand-400 animate-pulse">
+                                Click to reveal the truth ↴
+                            </div>
+                        </div>
+
+                        <!-- Back Face (The Reality) -->
+                        <div class="absolute inset-0 w-full h-full bg-gradient-to-br from-brand-950 to-slate-900 border-2 border-brand-500/50 p-6 rounded-2xl flex flex-col justify-between backface-hidden rotate-y-180 shadow-2xl">
+                            <div>
+                                <span class="text-xs text-brand-400 font-mono uppercase tracking-wider">The Real Difference</span>
+                                <h3 class="text-2xl font-black mt-2 text-white">Quality, Not Quantity.</h3>
+                            </div>
+                            <p class="text-slate-200 text-sm leading-relaxed">
+                                The true differentiator between someone who knows facts and someone who understands is the <strong class="text-brand-300">quality of details</strong> they process—not the sheer volume of information.
+                            </p>
+                            <div class="p-3 bg-brand-500/10 rounded-lg border border-brand-500/30 text-center">
+                                <p class="text-xs font-mono text-brand-300">"Precision is subtraction, not addition."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 2: Picky vs Precise Comparison Dynamic Card -->
+    <section id="contrast" class="space-y-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+                <span class="text-xs text-brand-400 font-mono uppercase">Slide 2 — Detail ≠ Detail-Oriented</span>
+                <h3 class="text-2xl md:text-3xl font-extrabold text-white">Being Picky vs. Being Precise</h3>
+                <p class="text-slate-400 text-sm mt-1">Hover or tap items to observe the conceptual shift.</p>
+            </div>
+            <div class="bg-slate-900 px-4 py-2 rounded-xl border border-slate-800 text-xs text-slate-300">
+                Key Principle: <span class="text-brand-400 font-bold">Subtraction > Addition</span>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+            <!-- Table Card -->
+            <div class="bg-slate-900/60 rounded-2xl border border-slate-800/80 p-6 shadow-xl space-y-4">
+                <div class="grid grid-cols-2 gap-4 pb-3 border-b border-slate-800 font-bold tracking-wider text-sm">
+                    <div class="text-slate-400 flex items-center gap-1.5">
+                        <span class="w-2.5 h-2.5 rounded-full bg-red-500/80"></span>
+                        BEING PICKY
+                    </div>
+                    <div class="text-brand-400 flex items-center gap-1.5">
+                        <span class="w-2.5 h-2.5 rounded-full bg-brand-500"></span>
+                        BEING PRECISE
+                    </div>
+                </div>
+
+                <div class="space-y-2">
+                    <!-- Row 1 -->
+                    <div class="group grid grid-cols-2 gap-4 p-3 rounded-lg hover:bg-slate-800/60 transition-all cursor-pointer" onclick="highlightComparison(0)">
+                        <div class="text-slate-300 text-sm">Adds more information</div>
+                        <div class="text-brand-300 text-sm font-semibold">Selects the right information</div>
+                    </div>
+                    <!-- Row 2 -->
+                    <div class="group grid grid-cols-2 gap-4 p-3 rounded-lg hover:bg-slate-800/60 transition-all cursor-pointer" onclick="highlightComparison(1)">
+                        <div class="text-slate-300 text-sm">Focuses on everything</div>
+                        <div class="text-brand-300 text-sm font-semibold">Focuses on what matters</div>
+                    </div>
+                    <!-- Row 3 -->
+                    <div class="group grid grid-cols-2 gap-4 p-3 rounded-lg hover:bg-slate-800/60 transition-all cursor-pointer" onclick="highlightComparison(2)">
+                        <div class="text-slate-300 text-sm">Creates complexity</div>
+                        <div class="text-brand-300 text-sm font-semibold">Creates clarity</div>
+                    </div>
+                    <!-- Row 4 -->
+                    <div class="group grid grid-cols-2 gap-4 p-3 rounded-lg hover:bg-slate-800/60 transition-all cursor-pointer" onclick="highlightComparison(3)">
+                        <div class="text-slate-300 text-sm">Micromanages</div>
+                        <div class="text-brand-300 text-sm font-semibold">Understands root causes</div>
+                    </div>
+                    <!-- Row 5 -->
+                    <div class="group grid grid-cols-2 gap-4 p-3 rounded-lg hover:bg-slate-800/60 transition-all cursor-pointer" onclick="highlightComparison(4)">
+                        <div class="text-slate-300 text-sm">Talks more</div>
+                        <div class="text-brand-300 text-sm font-semibold">Explains better</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contextual Insight Panel -->
+            <div class="bg-gradient-to-br from-slate-900 to-brand-950/40 rounded-2xl border border-slate-800 p-6 flex flex-col justify-between">
+                <div class="space-y-4">
+                    <h4 class="text-xs font-mono text-brand-400 uppercase tracking-widest">Selected Insight Analysis</h4>
+                    <div id="insight-display" class="space-y-3">
+                        <p class="text-lg font-bold text-white">Interactive Comparative View</p>
+                        <p class="text-slate-400 text-sm">
+                            Click or hover on any of the core behavioral contrasts on the left to see the direct tactical impact of both traits.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mt-8 p-4 bg-slate-950/80 rounded-xl border border-slate-800 flex gap-3 items-start">
+                    <span class="text-2xl mt-0.5">💡</span>
+                    <div>
+                        <h5 class="text-xs font-bold text-white uppercase">The Outcome Difference</h5>
+                        <p class="text-xs text-slate-400 mt-1">
+                            The picky professional causes high mental friction and team fatigue. The precise professional acts as an amplifier, driving swift decisions and strategic momentum.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 3: Transfer Details vs Know Details Interactive Dashboard -->
+    <section class="grid md:grid-cols-12 gap-8 items-stretch">
+        <!-- Dashboard Control Left -->
+        <div class="md:col-span-5 space-y-6 flex flex-col justify-between">
+            <div class="space-y-4">
+                <span class="text-xs text-brand-400 font-mono uppercase">Slide 3 — Transfer vs. Know Details</span>
+                <h3 class="text-3xl font-extrabold text-white">Understanding Causal Pathways</h3>
+                <p class="text-slate-300 text-sm leading-relaxed">
+                    Most reports list observations: "The page has traffic, CTR dropped, Revenue is down." That's simple transfer of details. Real capability lives in understanding the <span class="text-brand-400 font-semibold">why</span>.
+                </p>
+            </div>
+
+            <!-- Toggle Switcher -->
+            <div class="bg-slate-900 p-2 rounded-xl border border-slate-800 grid grid-cols-2 gap-2">
+                <button onclick="setDashboardView('transfer')" id="btn-tab-transfer" class="py-2.5 px-4 text-xs font-bold rounded-lg transition-all bg-brand-500 text-slate-900">
+                    1. Transfer Details
+                </button>
+                <button onclick="setDashboardView('know')" id="btn-tab-know" class="py-2.5 px-4 text-xs font-bold rounded-lg transition-all text-slate-400 hover:text-white">
+                    2. Know Details
+                </button>
+            </div>
+
+            <div class="p-4 bg-brand-500/5 rounded-xl border border-brand-500/10">
+                <span class="text-xs text-brand-400 font-semibold uppercase tracking-wider block">Key Message</span>
+                <p class="text-xs text-slate-400 mt-1">Data is mere information. True details form understanding.</p>
+            </div>
+        </div>
+
+        <!-- Dashboard Window Right -->
+        <div class="md:col-span-7 bg-[#0c1220] rounded-2xl border border-slate-800 overflow-hidden shadow-2xl flex flex-col">
+            <!-- Window header -->
+            <div class="px-4 py-3 bg-slate-950/60 border-b border-slate-800/80 flex items-center justify-between">
+                <div class="flex items-center gap-1.5">
+                    <span class="w-3 h-3 rounded-full bg-red-500/30"></span>
+                    <span class="w-3 h-3 rounded-full bg-yellow-500/30"></span>
+                    <span class="w-3 h-3 rounded-full bg-green-500/30"></span>
+                </div>
+                <span class="text-xs text-slate-400 font-mono" id="dash-heading-mode">MODE: Reporting Mode</span>
+            </div>
+
+            <!-- Window Content -->
+            <div class="p-6 flex-1 flex flex-col justify-center" id="dash-main-content">
+                <!-- Content dynamically injected via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 4: The Iceberg of Expertise -->
+    <section id="iceberg" class="relative overflow-hidden rounded-3xl bg-slate-950 border border-slate-850 p-8 md:p-12">
+        <div class="grid md:grid-cols-12 gap-8 items-stretch">
+            <div class="md:col-span-5 space-y-6 flex flex-col justify-between">
+                <div class="space-y-4">
+                    <span class="text-xs text-brand-400 font-mono uppercase">Slide 4 — The Iceberg of Expertise</span>
+                    <h3 class="text-3xl font-extrabold text-white mt-1">The Iceberg of Expertise</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Most stakeholders see only the tip of the ice: the presentations, the decisions, the final slide decks.
+                    </p>
+                    <p class="text-slate-400 text-sm">
+                        But the entire validity of those recommendations lies deep underwater, constructed from exhaustive mechanism tracing, structural questioning, and boundless curiosity.
+                    </p>
+                </div>
+                <div class="space-y-3 pt-2">
+                    <span class="text-xs text-slate-400 font-mono uppercase block">Inspect Iceberg Levels:</span>
+                    <div class="grid grid-cols-2 gap-2">
+                        <button onclick="revealIcebergLevel(1)" class="px-3 py-2 text-left text-xs font-semibold rounded bg-slate-900 border border-slate-800 text-slate-300 hover:border-brand-500/50 transition-colors">1. Visible Results</button>
+                        <button onclick="revealIcebergLevel(2)" class="px-3 py-2 text-left text-xs font-semibold rounded bg-slate-900 border border-slate-800 text-slate-300 hover:border-brand-500/50 transition-colors">2. Visible Details</button>
+                        <button onclick="revealIcebergLevel(3)" class="px-3 py-2 text-left text-xs font-semibold rounded bg-slate-900 border border-slate-800 text-slate-300 hover:border-brand-500/50 transition-colors">3. Deep Understanding</button>
+                        <button onclick="revealIcebergLevel(4)" class="px-3 py-2 text-left text-xs font-semibold rounded bg-slate-900 border border-slate-800 text-slate-300 hover:border-brand-500/50 transition-colors">4. Raw Curiosity</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Visual representation of Iceberg -->
+            <div class="md:col-span-7 flex flex-col gap-6 justify-center">
+                <div class="grid sm:grid-cols-12 gap-6 items-stretch">
+                    
+                    <!-- Interactive Iceberg Graphics -->
+                    <div class="sm:col-span-7 flex flex-col gap-3 justify-center">
+                        
+                        <!-- Layer 1: Results (Above Water) -->
+                        <div id="iceberg-layer-1" onclick="revealIcebergLevel(1)" 
+                             class="cursor-pointer mx-auto w-[65%] border rounded-xl p-3 text-center transition-all duration-300 shadow-md">
+                            <span class="text-[9px] font-mono tracking-wider block font-bold" id="iceberg-lbl-1">ABOVE WATER • LEVEL 1</span>
+                            <div class="font-extrabold text-xs sm:text-sm mt-0.5" id="iceberg-title-1">RESULTS</div>
+                            <span class="text-[10px] block opacity-80 mt-1">Presentations & Recommendations</span>
+                        </div>
+
+                        <!-- Spaced neon Water Divider (Separated layout, no text collisions) -->
+                        <div class="py-2 relative flex items-center justify-center">
+                            <div class="absolute left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-cyan-500 to-transparent shadow-[0_0_10px_rgba(6,182,212,0.8)] z-10"></div>
+                            <span class="relative z-20 px-3 py-0.5 rounded-full bg-[#0c1220] border border-cyan-500/40 text-[9px] font-mono uppercase text-cyan-400 tracking-widest font-extrabold">
+                                🌊 WATER LINE (VISIBILITY LIMIT)
+                            </span>
+                        </div>
+
+                        <!-- Layer 2: Visible Details (Below Water) -->
+                        <div id="iceberg-layer-2" onclick="revealIcebergLevel(2)" 
+                             class="cursor-pointer mx-auto w-[80%] border rounded-xl p-3 text-center transition-all duration-300 shadow-md">
+                            <span class="text-[9px] font-mono tracking-wider block font-bold" id="iceberg-lbl-2">UNDERWATER • LEVEL 2</span>
+                            <div class="font-extrabold text-xs sm:text-sm mt-0.5" id="iceberg-title-2">VISIBLE DETAILS</div>
+                            <span class="text-[10px] block opacity-80 mt-1">Isolated Data Points</span>
+                        </div>
+
+                        <!-- Layer 3: Deep Understanding (Below Water) -->
+                        <div id="iceberg-layer-3" onclick="revealIcebergLevel(3)" 
+                             class="cursor-pointer mx-auto w-[90%] border rounded-xl p-3 text-center transition-all duration-300 shadow-md">
+                            <span class="text-[9px] font-mono tracking-wider block font-bold" id="iceberg-lbl-3">UNDERWATER • LEVEL 3</span>
+                            <div class="font-extrabold text-xs sm:text-sm mt-0.5" id="iceberg-title-3">DEEP UNDERSTANDING</div>
+                            <span class="text-[10px] block opacity-80 mt-1">Mechanisms & Causal Chains</span>
+                        </div>
+
+                        <!-- Layer 4: Curiosity (Below Water) -->
+                        <div id="iceberg-layer-4" onclick="revealIcebergLevel(4)" 
+                             class="cursor-pointer mx-auto w-full border rounded-xl p-3 text-center transition-all duration-300 shadow-md">
+                            <span class="text-[9px] font-mono tracking-wider block font-bold" id="iceberg-lbl-4">UNDERWATER • LEVEL 4</span>
+                            <div class="font-extrabold text-xs sm:text-sm mt-0.5" id="iceberg-title-4">CURIOSITY</div>
+                            <span class="text-[10px] block opacity-80 mt-1">The Obsession with "Why"</span>
+                        </div>
+                    </div>
+
+                    <!-- Explanation Bubble -->
+                    <div class="sm:col-span-5 bg-slate-900 border border-slate-800 p-5 rounded-2xl flex flex-col justify-between shadow-xl">
+                        <div>
+                            <div class="flex items-center gap-1.5">
+                                <span class="w-2 h-2 rounded-full bg-brand-500 animate-ping"></span>
+                                <h4 class="text-xs font-mono text-brand-400 uppercase tracking-wider" id="iceberg-detail-level">Selected Depth</h4>
+                            </div>
+                            <p class="text-sm font-bold text-white mt-2 border-b border-slate-800 pb-2" id="iceberg-detail-title">Iceberg Explorer</p>
+                            <p class="text-xs text-slate-300 mt-2 leading-relaxed" id="iceberg-detail-desc">
+                                Select a level of the Iceberg of Expertise on the left to inspect its role, components, and impact.
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-2 border-t border-slate-800 text-[10px] text-slate-500 font-mono">
+                            Interact with the model above.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 5 & Slide 7: Framework Engines (The 5 Whys & Precision Pyramid) -->
+    <section id="frameworks" class="grid lg:grid-cols-2 gap-8 items-stretch">
+        <!-- 5 Whys Interactive Engine -->
+        <div class="bg-slate-900/80 rounded-3xl border border-slate-850 p-6 flex flex-col justify-between space-y-6">
+            <div class="space-y-2">
+                <span class="text-xs text-brand-400 font-mono uppercase">Slide 5 — How Do We Go Deep?</span>
+                <h3 class="text-2xl font-black text-white">The 5 Whys Interactive Engine</h3>
+                <p class="text-slate-300 text-xs">
+                    Tracing symptoms to core organizational decisions. Follow the chain of discovery below by stepping through each "Why".
+                </p>
+            </div>
+
+            <!-- Interative Chain -->
+            <div class="space-y-3 relative">
+                <!-- Connecting Line -->
+                <div class="absolute left-[21px] top-6 bottom-6 w-0.5 bg-brand-500/20 z-0"></div>
+
+                <!-- Level 0: Symptom -->
+                <div class="flex items-start gap-4 relative z-10">
+                    <div class="w-11 h-11 rounded-full bg-red-950 border border-red-500/40 flex items-center justify-center font-mono text-xs text-red-300 shrink-0">Start</div>
+                    <div>
+                        <h4 class="text-xs font-mono text-slate-400">INITIAL OBSERVATION</h4>
+                        <p class="text-sm font-bold text-white">CTR decreased significantly on our target campaigns.</p>
+                    </div>
+                </div>
+
+                <!-- Level 1 -->
+                <div id="whys-step-1" class="flex items-start gap-4 relative z-10 opacity-30 transition-all duration-300">
+                    <div class="w-11 h-11 rounded-full bg-slate-950 border border-slate-800 flex items-center justify-center font-mono text-xs text-slate-400 shrink-0 select-none">Why?</div>
+                    <div>
+                        <h4 class="text-xs font-mono text-brand-400">LEVEL 1 ANSWER</h4>
+                        <p class="text-sm font-semibold text-slate-300">Audience engagement dropped because they stopped clicking.</p>
+                    </div>
+                </div>
+
+                <!-- Level 2 -->
+                <div id="whys-step-2" class="flex items-start gap-4 relative z-10 opacity-30 transition-all duration-300">
+                    <div class="w-11 h-11 rounded-full bg-slate-950 border border-slate-800 flex items-center justify-center font-mono text-xs text-slate-400 shrink-0 select-none">Why?</div>
+                    <div>
+                        <h4 class="text-xs font-mono text-brand-400">LEVEL 2 ANSWER</h4>
+                        <p class="text-sm font-semibold text-slate-300">Frequency increased above 5 exposures, creating viewer fatigue.</p>
+                    </div>
+                </div>
+
+                <!-- Level 3 -->
+                <div id="whys-step-3" class="flex items-start gap-4 relative z-10 opacity-30 transition-all duration-300">
+                    <div class="w-11 h-11 rounded-full bg-slate-950 border border-slate-800 flex items-center justify-center font-mono text-xs text-slate-400 shrink-0 select-none">Why?</div>
+                    <div>
+                        <h4 class="text-xs font-mono text-brand-400">LEVEL 3 ANSWER</h4>
+                        <p class="text-sm font-semibold text-slate-300">The total target audience size was defined too narrowly.</p>
+                    </div>
+                </div>
+
+                <!-- Level 4 -->
+                <div id="whys-step-4" class="flex items-start gap-4 relative z-10 opacity-30 transition-all duration-300">
+                    <div class="w-11 h-11 rounded-full bg-slate-950 border border-slate-800 flex items-center justify-center font-mono text-xs text-slate-400 shrink-0 select-none">Why?</div>
+                    <div>
+                        <h4 class="text-xs font-mono text-brand-400">LEVEL 4 ANSWER</h4>
+                        <p class="text-sm font-semibold text-slate-300">Targeting options became aggressively restrictive to maximize efficiency.</p>
+                    </div>
+                </div>
+
+                <!-- Level 5 -->
+                <div id="whys-step-5" class="flex items-start gap-4 relative z-10 opacity-30 transition-all duration-300">
+                    <div class="w-11 h-11 rounded-full bg-brand-900 border border-brand-500/50 flex items-center justify-center font-mono text-xs text-brand-400 shrink-0 select-none">Goal</div>
+                    <div>
+                        <h4 class="text-xs font-mono text-brand-400">ROOT CAUSE IDENTIFIED</h4>
+                        <p class="text-sm font-bold text-white">We optimized for efficiency metrics without scaling or guardrails.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Controller -->
+            <div class="flex items-center justify-between border-t border-slate-800 pt-4">
+                <span class="text-xs text-slate-400" id="whys-counter">Step 0 of 5</span>
+                <div class="flex gap-2">
+                    <button onclick="resetWhys()" class="px-3 py-1.5 text-xs font-mono border border-slate-800 hover:bg-slate-800 text-slate-300 rounded transition-colors">Reset</button>
+                    <button onclick="stepWhys()" id="btn-next-why" class="px-4 py-1.5 text-xs font-bold bg-brand-500 text-slate-900 hover:bg-brand-400 rounded transition-colors">Ask "Why?"</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- The Precision Pyramid -->
+        <div class="bg-slate-900/80 rounded-3xl border border-slate-850 p-6 flex flex-col justify-between space-y-6">
+            <div class="space-y-2">
+                <span class="text-xs text-brand-400 font-mono uppercase">Slide 7 — The Precision Pyramid</span>
+                <h3 class="text-2xl font-black text-white">The Precision Pyramid</h3>
+                <p class="text-slate-300 text-xs">
+                    Where does your team spend their thinking time? Most spend it converting data to information. High-performing teams exist inside insights.
+                </p>
+            </div>
+
+            <!-- Pyramid Visualizer -->
+            <div class="relative flex flex-col items-center justify-center flex-1 my-4">
+                <!-- Level 4: Objective -->
+                <div onclick="selectPyramid('objective')" class="cursor-pointer group w-[50%] h-10 bg-brand-900/80 hover:bg-brand-900 border border-brand-500/35 rounded-t-lg flex items-center justify-center text-xs font-bold text-brand-200 transition-all mb-1 shadow-lg">
+                    OBJECTIVE
+                </div>
+                <!-- Level 3: Critical Detail -->
+                <div onclick="selectPyramid('detail')" class="cursor-pointer group w-[65%] h-10 bg-teal-900/70 hover:bg-teal-900 border border-teal-500/35 flex items-center justify-center text-xs font-bold text-teal-200 transition-all mb-1 shadow-lg">
+                    CRITICAL DETAIL
+                </div>
+                <!-- Level 2: Information -->
+                <div onclick="selectPyramid('info')" class="cursor-pointer group w-[80%] h-10 bg-slate-800/80 hover:bg-slate-800 border border-slate-700 flex items-center justify-center text-xs font-medium text-slate-200 transition-all mb-1 shadow-md">
+                    INFORMATION
+                </div>
+                <!-- Level 1: Data -->
+                <div onclick="selectPyramid('data')" class="cursor-pointer group w-[95%] h-10 bg-slate-850/60 hover:bg-slate-850 border border-slate-800 rounded-b-lg flex items-center justify-center text-xs font-medium text-slate-300 transition-all shadow-sm">
+                    DATA
+                </div>
+
+                <!-- Hover Overlay Helper -->
+                <div class="absolute right-0 top-0 text-[10px] text-slate-500 font-mono hidden md:block">Click layers to inspect</div>
+            </div>
+
+            <!-- Pyramid Description Area -->
+            <div id="pyramid-desc" class="p-4 bg-slate-950/60 rounded-xl border border-slate-850 text-xs space-y-1">
+                <h4 class="font-bold text-white">Click any segment of the pyramid</h4>
+                <p class="text-slate-400">Discover where average teams get trapped compared to where industry-defining playbooks are formulated.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 6: The Squirrel Video Metaphor -->
+    <section class="relative overflow-hidden rounded-3xl bg-gradient-to-r from-slate-950 via-slate-900 to-slate-950 border border-slate-850 p-8 md:p-12">
+        <div class="grid md:grid-cols-12 gap-8 items-center">
+            <!-- Left Narrative -->
+            <div class="md:col-span-6 space-y-6">
+                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-500/10 border border-brand-500/20 text-brand-400 text-xs font-mono">
+                    Slide 6 — The Squirrel Video Metaphor
+                </div>
+                <h3 class="text-3xl font-black text-white">
+                    Solve the Local Obstacle, Maintain the Global Goal
+                </h3>
+                <p class="text-slate-300 text-sm leading-relaxed">
+                    In Mark Rober's famous squirrel obstacle course, the squirrel never attempts to solve the absolute scale of the entire maze all at once.
+                </p>
+                <div class="border-l-2 border-brand-500 pl-4 space-y-1">
+                    <p class="text-xs text-slate-400 font-semibold uppercase tracking-wider">How the Squirrel Solves Problems:</p>
+                    <p class="text-sm text-slate-200">
+                        It focuses entirely on <strong class="text-brand-300">this jump</strong>, <strong class="text-brand-300">that bridge</strong>, and <strong class="text-brand-300">this specific rope</strong>. But it only tolerates these obstacles because it understands the global objective: <strong class="text-white">Get the Nut.</strong>
+                    </p>
+                </div>
+                <div class="p-3 bg-brand-500/5 rounded-xl border border-brand-500/10 text-xs text-slate-400 italic">
+                    "Teams often focus on all obstacles simultaneously, completely lose sight of the target, and fail."
+                </div>
+            </div>
+
+            <!-- Right Visual Model / Interactive Course -->
+            <div class="md:col-span-6 bg-slate-900/60 p-6 rounded-2xl border border-slate-800 space-y-6">
+                <h4 class="text-sm font-bold text-white tracking-wide">The Interactive Squirrel Obstacle Course</h4>
+                
+                <div class="relative py-8 flex flex-col md:flex-row items-center justify-between gap-4">
+                    <!-- Progress Line background -->
+                    <div class="absolute left-1/2 top-4 bottom-4 md:left-4 md:right-4 md:top-1/2 w-0.5 md:w-auto md:h-0.5 bg-slate-800 pointer-events-none z-0"></div>
+
+                    <!-- Step 1 -->
+                    <div class="relative z-10 text-center cursor-pointer group" onclick="highlightSquirrelStep(1)">
+                        <div id="squirrel-circle-1" class="w-10 h-10 rounded-full bg-slate-950 border-2 border-slate-700 group-hover:border-brand-400 flex items-center justify-center text-xs font-bold text-slate-400 transition-colors mx-auto">1</div>
+                        <span class="block text-[10px] text-slate-400 font-mono mt-1">Local Focus</span>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="relative z-10 text-center cursor-pointer group" onclick="highlightSquirrelStep(2)">
+                        <div id="squirrel-circle-2" class="w-10 h-10 rounded-full bg-slate-950 border-2 border-slate-700 group-hover:border-brand-400 flex items-center justify-center text-xs font-bold text-slate-400 transition-colors mx-auto">2</div>
+                        <span class="block text-[10px] text-slate-400 font-mono mt-1">Mechanism</span>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="relative z-10 text-center cursor-pointer group" onclick="highlightSquirrelStep(3)">
+                        <div id="squirrel-circle-3" class="w-10 h-10 rounded-full bg-slate-950 border-2 border-slate-700 group-hover:border-brand-400 flex items-center justify-center text-xs font-bold text-slate-400 transition-colors mx-auto">3</div>
+                        <span class="block text-[10px] text-slate-400 font-mono mt-1">Keep Prize</span>
+                    </div>
+
+                    <!-- Target -->
+                    <div class="relative z-10 text-center">
+                        <div class="w-10 h-10 rounded-full bg-brand-900 border-2 border-brand-500 flex items-center justify-center text-xs font-bold text-brand-400 mx-auto">🥜</div>
+                        <span class="block text-[10px] text-brand-400 font-mono mt-1">The Nut</span>
+                    </div>
+                </div>
+
+                <!-- Explanation Box -->
+                <div id="squirrel-panel" class="p-4 bg-slate-950 rounded-xl border border-slate-850 min-h-[100px] flex flex-col justify-center">
+                    <p class="text-xs text-brand-400 font-mono uppercase">Step Explanation</p>
+                    <p class="text-sm font-semibold text-slate-200 mt-1">Click steps 1, 2, or 3 to inspect the squirrel philosophy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 8, 9, 10: Real-world Applications (Retail Media, Scaling, and Expert duel) -->
+    <section class="grid lg:grid-cols-12 gap-8 items-stretch">
+        
+        <!-- Retail Media Scenario Analysis -->
+        <div class="lg:col-span-7 bg-slate-900/60 rounded-3xl border border-slate-850 p-6 flex flex-col justify-between">
+            <div class="space-y-4">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <span class="text-xs text-brand-400 font-mono uppercase">Slides 8 & 9 — The Retail Media Playbook</span>
+                        <h3 class="text-2xl font-black text-white mt-1">Process Scaling is Rooted in Details</h3>
+                    </div>
+                    <span class="p-2 bg-emerald-500/10 rounded-lg text-emerald-400 border border-emerald-500/30 text-xs font-mono">Case Study</span>
+                </div>
+                <p class="text-slate-300 text-xs">
+                    Scaling does not mean building generic templates. It means extracting the few elements that sparked original success and baking them directly into the operation.
+                </p>
+
+                <!-- Comparison Toggle Tabs -->
+                <div class="grid grid-cols-2 gap-2 bg-slate-950 p-1.5 rounded-xl border border-slate-850">
+                    <button onclick="setRetailView('basic')" id="btn-retail-basic" class="py-2 px-3 text-xs font-semibold rounded-lg bg-slate-850 text-white transition-all">
+                        Standard Reporting (Fail to Scale)
+                    </button>
+                    <button onclick="setRetailView('expert')" id="btn-retail-expert" class="py-2 px-3 text-xs font-semibold rounded-lg text-slate-400 hover:text-white transition-all">
+                        Deep Playbook (Process Scale)
+                    </button>
+                </div>
+
+                <!-- Retail Media Interactive Cards -->
+                <div id="retail-content-area" class="space-y-4 pt-2">
+                    <!-- Loaded dynamically via js -->
+                </div>
+            </div>
+
+            <!-- Formula Banner -->
+            <div class="mt-6 p-3 bg-slate-950 rounded-xl border border-slate-850 flex items-center justify-between">
+                <span class="text-xs text-slate-400 uppercase font-mono">Scaling Formula</span>
+                <span class="text-xs font-mono font-bold text-brand-400">Knowledge → Detail → Process → Scale</span>
+            </div>
+        </div>
+
+        <!-- Slide 10: The Expert Duel Visualizer -->
+        <div class="lg:col-span-5 bg-slate-900/60 rounded-3xl border border-slate-850 p-6 flex flex-col justify-between space-y-6">
+            <div class="space-y-2">
+                <span class="text-xs text-brand-400 font-mono uppercase">Slide 10 — Surface Knowledge vs Depth</span>
+                <h3 class="text-2xl font-black text-white">The Danger of Surface Knowledge</h3>
+                <p class="text-slate-300 text-xs">
+                    Who makes higher-impact decisions when the system is under unprecedented friction?
+                </p>
+            </div>
+
+            <!-- Visual representation of Expert Duel -->
+            <div class="grid grid-cols-2 gap-4">
+                <!-- Expert A Card -->
+                <div onclick="selectExpert('A')" id="expert-card-a" class="cursor-pointer group p-4 rounded-2xl bg-slate-950 border border-slate-800 hover:border-red-500/40 transition-all text-center space-y-3">
+                    <div class="text-2xl">🗣️</div>
+                    <h4 class="text-xs font-bold text-red-400 uppercase tracking-wider">Expert A</h4>
+                    <p class="text-[11px] text-slate-400">Knows <strong class="text-white">100 superficial facts</strong>. Reports outcomes immediately. Fails to locate structural issues.</p>
+                    <span class="inline-block px-2.5 py-0.5 rounded bg-red-950 text-red-400 text-[10px] font-mono border border-red-900/50">Shallow Metrics</span>
+                </div>
+
+                <!-- Expert B Card -->
+                <div onclick="selectExpert('B')" id="expert-card-b" class="cursor-pointer group p-4 rounded-2xl bg-slate-950 border-2 border-brand-500/50 transition-all text-center space-y-3 shadow-lg shadow-brand-500/10">
+                    <div class="text-2xl animate-bounce">🔬</div>
+                    <h4 class="text-xs font-bold text-brand-400 uppercase tracking-wider">Expert B</h4>
+                    <p class="text-[11px] text-slate-400">Knows <strong class="text-white">10 key mechanisms</strong> deeply. Masters root causality. Builds scalable processes.</p>
+                    <span class="inline-block px-2.5 py-0.5 rounded bg-brand-950 text-brand-400 text-[10px] font-mono border border-brand-900/50">Causal Depth</span>
+                </div>
+            </div>
+
+            <!-- Dynamic Decision Impact Display -->
+            <div id="expert-panel" class="p-4 bg-slate-950 rounded-xl border border-slate-850 min-h-[90px] flex flex-col justify-center">
+                <p class="text-xs text-brand-400 font-mono uppercase">Expert Decision Metric</p>
+                <p class="text-xs text-slate-300 mt-1">Select an Expert above to evaluate their operational influence and team value.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slides 11 & 12 & Infographic Concept Mapping -->
+    <section class="grid lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Concepts Maps Side-by-Side -->
+        <div class="lg:col-span-8 bg-slate-900/80 rounded-3xl border border-slate-850 p-6 space-y-6">
+            <div>
+                <span class="text-xs text-brand-400 font-mono uppercase">Infographic Concept Model</span>
+                <h3 class="text-2xl font-black text-white">The Precision Flow Diagram</h3>
+                <p class="text-slate-400 text-xs mt-1">Understanding the branching vectors of team effort.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-4">
+                <!-- Column A -->
+                <div class="p-4 rounded-2xl bg-slate-950 border border-slate-800 space-y-3">
+                    <h4 class="text-xs font-bold text-red-400 tracking-wider font-mono uppercase flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-red-500"></span>
+                        Vector A: Superficial Execution
+                    </h4>
+                    
+                    <div class="space-y-1 text-xs">
+                        <div class="p-2.5 bg-slate-900 rounded border border-slate-800/80 flex justify-between items-center">
+                            <span class="text-slate-400">Focus:</span>
+                            <span class="text-slate-200 font-medium">Many Details</span>
+                        </div>
+                        <div class="p-2.5 bg-slate-900 rounded border border-slate-800/80 flex justify-between items-center">
+                            <span class="text-slate-400">Output:</span>
+                            <span class="text-slate-200 font-medium">Information Only</span>
+                        </div>
+                        <div class="p-2.5 bg-slate-900 rounded border border-slate-800/80 flex justify-between items-center">
+                            <span class="text-slate-400">Method:</span>
+                            <span class="text-slate-200 font-medium">Know What (Reporting)</span>
+                        </div>
+                        <div class="p-2.5 bg-slate-900 rounded border border-slate-800/80 flex justify-between items-center">
+                            <span class="text-slate-400">Action:</span>
+                            <span class="text-slate-200 font-medium">Uncoordinated Activity</span>
+                        </div>
+                        <div class="p-2.5 bg-slate-900 rounded border border-slate-800/80 flex justify-between items-center">
+                            <span class="text-slate-400">Result:</span>
+                            <span class="text-red-400 font-bold">Complexity & Friction</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column B -->
+                <div class="p-4 rounded-2xl bg-gradient-to-br from-brand-950/20 to-slate-950 border-2 border-brand-500/30 space-y-3 shadow-lg shadow-brand-500/5">
+                    <h4 class="text-xs font-bold text-brand-400 tracking-wider font-mono uppercase flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-brand-500"></span>
+                        Vector B: Precise Performance
+                    </h4>
+                    
+                    <div class="space-y-1 text-xs">
+                        <div class="p-2.5 bg-slate-900/85 rounded border border-slate-800 flex justify-between items-center">
+                            <span class="text-slate-400">Focus:</span>
+                            <span class="text-brand-300 font-bold">Relevant Details</span>
+                        </div>
+                        <div class="p-2.5 bg-slate-900/85 rounded border border-slate-800 flex justify-between items-center">
+                            <span class="text-slate-400">Output:</span>
+                            <span class="text-brand-300 font-bold">Deep Understanding</span>
+                        </div>
+                        <div class="p-2.5 bg-slate-900/85 rounded border border-slate-800 flex justify-between items-center">
+                            <span class="text-slate-400">Method:</span>
+                            <span class="text-brand-300 font-bold">Know Why (Causality)</span>
+                        </div>
+                        <div class="p-2.5 bg-slate-900/85 rounded border border-slate-800 flex justify-between items-center">
+                            <span class="text-slate-400">Action:</span>
+                            <span class="text-brand-300 font-bold">Targeted Decision Making</span>
+                        </div>
+                        <div class="p-2.5 bg-slate-900/85 rounded border border-slate-800 flex justify-between items-center">
+                            <span class="text-brand-400 font-black">Sustainable Impact & Scale</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 11: Team Operating Rules Checklist -->
+        <div class="lg:col-span-4 bg-slate-900/60 rounded-3xl border border-slate-850 p-6 flex flex-col justify-between space-y-6">
+            <div class="space-y-3">
+                <span class="text-xs text-brand-400 font-mono uppercase">Slide 11 — Team Operating Rules</span>
+                <h3 class="text-2xl font-black text-white">The Quality Guardrails</h3>
+                <p class="text-slate-300 text-xs">
+                    Before recommending any campaign modifications, target shifts, or budget pivots, ensure your project teams ask:
+                </p>
+            </div>
+
+            <!-- Interactive Checklist -->
+            <div class="space-y-2.5">
+                <label class="flex items-start gap-3 p-3 bg-slate-950 rounded-xl border border-slate-850 hover:border-brand-500/30 transition-all cursor-pointer">
+                    <input type="checkbox" class="mt-1 accent-brand-500 rounded border-slate-700 bg-slate-900" checked>
+                    <div class="text-xs">
+                        <p class="font-bold text-white">What is our central objective?</p>
+                        <p class="text-slate-400 text-[10px]">Identify the "Nut" (Our Core Target Goal).</p>
+                    </div>
+                </label>
+                <label class="flex items-start gap-3 p-3 bg-slate-950 rounded-xl border border-slate-850 hover:border-brand-500/30 transition-all cursor-pointer">
+                    <input type="checkbox" class="mt-1 accent-brand-500 rounded border-slate-700 bg-slate-900" checked>
+                    <div class="text-xs">
+                        <p class="font-bold text-white">Which 3 details influence it most?</p>
+                        <p class="text-slate-400 text-[10px]">Identify the crucial mechanical drivers.</p>
+                    </div>
+                </label>
+                <label class="flex items-start gap-3 p-3 bg-slate-950 rounded-xl border border-slate-850 hover:border-brand-500/30 transition-all cursor-pointer">
+                    <input type="checkbox" class="mt-1 accent-brand-500 rounded border-slate-700 bg-slate-900">
+                    <div class="text-xs">
+                        <p class="font-bold text-white">Do we truly understand those 3?</p>
+                        <p class="text-slate-400 text-[10px]">Unpack each detail with the 5 Whys process.</p>
+                    </div>
+                </label>
+                <label class="flex items-start gap-3 p-3 bg-slate-950 rounded-xl border border-slate-850 hover:border-brand-500/30 transition-all cursor-pointer">
+                    <input type="checkbox" class="mt-1 accent-brand-500 rounded border-slate-700 bg-slate-900">
+                    <div class="text-xs">
+                        <p class="font-bold text-white">What evidence supports this?</p>
+                        <p class="text-slate-400 text-[10px]">Provide clear analytical proof, not speculation.</p>
+                    </div>
+                </label>
+            </div>
+
+            <p class="text-[10px] text-center text-slate-400 font-mono">
+                "If the answers are unclear, continue to dig."
+            </p>
+        </div>
+    </section>
+
+    <!-- Steve Jobs Cabinet Metaphor & Closing Section -->
+    <section class="rounded-3xl bg-slate-900 border border-slate-850 p-8 flex flex-col md:flex-row items-center justify-between gap-8">
+        <div class="flex-1 space-y-4">
+            <span class="text-xs text-brand-400 font-mono uppercase">Craftsmanship & Ownership</span>
+            <h3 class="text-2xl font-black text-white">Steve Jobs and the Woodworker's Cabinet</h3>
+            <p class="text-slate-300 text-sm leading-relaxed">
+                "A great carpenter doesn’t use cheap wood for the back panel of a custom cabinet, even if absolutely nobody is ever going to see it. Why? Because the craftsman knows it’s there, and that knowledge shapes the beauty, structural integrity, and confidence of the entire piece."
+            </p>
+            <p class="text-slate-400 text-xs">
+                In business and campaign structures, the "back panel of the cabinet" corresponds directly to the mechanisms, queries, clean code, and database layouts that lay out of sight. When you design with detail ownership, the final client deliverable glows with unparalleled stability.
+            </p>
+        </div>
+        <div class="md:w-1/3 bg-slate-950 border border-slate-800 p-6 rounded-2xl flex flex-col justify-center space-y-4 text-center">
+            <span class="text-4xl">🪵</span>
+            <div>
+                <p class="text-xs text-slate-400 font-mono">Closing Core Principle</p>
+                <p class="text-lg font-bold text-brand-400 mt-1">Excellence lives in the details.</p>
+                <p class="text-xs text-slate-300 mt-2">But not in all details. Only the right ones.</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer with Attribution -->
+<footer class="border-t border-slate-900 bg-[#070b12] py-8 text-slate-500">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+        <div class="space-y-1">
+            <p class="text-sm text-slate-400 font-bold tracking-tight uppercase">The Precision Playbook</p>
+            <p class="text-xs text-slate-500">Cultivating strategic depth and outcome-driven clarity.</p>
+        </div>
+        <div class="text-xs text-slate-400 bg-slate-950/40 border border-slate-800/60 px-4 py-2 rounded-xl text-center md:text-right">
+            Made by <span class="font-bold text-slate-300">Angelo Laino</span> with the support of AI prompts
+        </div>
+    </div>
+</footer>
+
+<!-- JavaScript Logic -->
+<script>
+    // State management
+    const state = {
+        // Provocation State
+        provocationRevealed: false,
+        // Slide 3 dashboard state
+        dashboardMode: 'transfer',
+        // Slide 5 '5 Whys' state
+        whysCounter: 0,
+        // Slide 6 squirrel state
+        activeSquirrelStep: 0
+    };
+
+    // --- Slide 1 Provocation Flip ---
+    function revealProvocation() {
+        const card = document.getElementById('provocation-card');
+        const btn = document.getElementById('btn-reveal');
+        
+        state.provocationRevealed = !state.provocationRevealed;
+        
+        if (state.provocationRevealed) {
+            card.style.transform = "rotateY(180deg)";
+            btn.innerText = "Hide the Truth";
+        } else {
+            card.style.transform = "rotateY(0deg)";
+            btn.innerText = "Reveal the Difference";
+        }
+    }
+
+    // --- Slide 2 Comparison Data Map ---
+    const comparisonInsights = [
+        {
+            title: "Selecting Right Information",
+            text: "A precise professional acts like a high-end lens: filtering out high-volume static, finding the signal that redirects project trajectories."
+        },
+        {
+            title: "Focusing on What Matters",
+            text: "Instead of drowning in 50 campaign columns, they pick the exact 3 levers (e.g. saturation frequency, targeting overlaps) that block progress."
+        },
+        {
+            title: "Creating clarity",
+            text: "Complexity is easy; simplicity is difficult. Precision trims details to distill workflows down to absolute, replicable formulas."
+        },
+        {
+            title: "Understanding Root Cause",
+            text: "Instead of treating superficial issues (e.g., swapping a graphic on a landing page), they fix underlying mechanisms (targeting criteria errors)."
+        },
+        {
+            title: "Explaining Better",
+            text: "They speak with structural authority. They don't require an hour of circular justifications because they understand causality intimately."
+        }
+    ];
+
+    function highlightComparison(index) {
+        const display = document.getElementById('insight-display');
+        const item = comparisonInsights[index];
+        if (item) {
+            display.innerHTML = `
+                <p class="text-lg font-bold text-brand-400">${item.title}</p>
+                <p class="text-slate-300 text-sm leading-relaxed">${item.text}</p>
+            `;
+        }
+    }
+
+    // --- Slide 3: Transfer vs. Know Dashboard ---
+    const dashboardViews = {
+        transfer: `
+            <div class="space-y-6">
+                <div class="flex items-center justify-between">
+                    <h4 class="text-lg font-bold text-white">Classic Report Overview</h4>
+                    <span class="text-xs text-slate-400 font-mono">Q3 Performance</span>
+                </div>
+                <div class="grid grid-cols-3 gap-4">
+                    <div class="p-4 bg-slate-900 rounded-xl border border-slate-800">
+                        <span class="text-xs text-slate-400 block font-mono uppercase">Revenue</span>
+                        <span class="text-xl font-bold text-slate-100">€2.5M</span>
+                    </div>
+                    <div class="p-4 bg-slate-900 rounded-xl border border-slate-800">
+                        <span class="text-xs text-slate-400 block font-mono uppercase">CTR</span>
+                        <span class="text-xl font-bold text-red-400">0.9%</span>
+                    </div>
+                    <div class="p-4 bg-slate-900 rounded-xl border border-slate-800">
+                        <span class="text-xs text-slate-400 block font-mono uppercase">Reach</span>
+                        <span class="text-xl font-bold text-slate-100">4.0M</span>
+                    </div>
+                </div>
+                <div class="p-3 bg-slate-900/50 rounded-lg text-xs text-slate-400 font-mono">
+                    💡 Anyone with eyes can read this card. This doesn't require deep expertise. It is simply transferring characters from report to screen.
+                </div>
+            </div>
+        `,
+        know: `
+            <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                    <h4 class="text-lg font-bold text-brand-400">Mechanical Analysis Dashboard</h4>
+                    <span class="text-xs text-brand-400 font-mono">Causality Mapping</span>
+                </div>
+                <div class="space-y-2">
+                    <div class="p-3 bg-slate-900 rounded-lg border border-slate-800 flex justify-between items-center text-xs">
+                        <span class="text-slate-300 font-semibold">Why CTR Dropped:</span>
+                        <span class="text-slate-400 font-mono">Target fatigue exceeded boundary</span>
+                    </div>
+                    <div class="p-3 bg-slate-900 rounded-lg border border-slate-800 flex justify-between items-center text-xs">
+                        <span class="text-slate-300 font-semibold">Underperforming Segment:</span>
+                        <span class="text-slate-400 font-mono">Desktop secondary placement</span>
+                    </div>
+                    <div class="p-3 bg-slate-900 rounded-lg border border-slate-800 flex justify-between items-center text-xs">
+                        <span class="text-slate-300 font-semibold">Critical saturation point:</span>
+                        <span class="text-brand-300 font-bold font-mono">Frequency limit: 4</span>
+                    </div>
+                    <div class="p-3 bg-slate-900 rounded-lg border border-slate-800 flex justify-between items-center text-xs">
+                        <span class="text-slate-300 font-semibold">Outcome Pivot Variable:</span>
+                        <span class="text-brand-300 font-bold font-mono">Audience list overlap size</span>
+                    </div>
+                </div>
+                <div class="p-3 bg-brand-900/20 rounded-lg text-xs text-brand-400 font-mono">
+                    ✅ This is deep expertise. You understand the dynamic system interaction that drove the shift, giving you a predictable path forward.
+                </div>
+            </div>
+        `
+    };
+
+    function setDashboardView(mode) {
+        state.dashboardMode = mode;
+        const container = document.getElementById('dash-main-content');
+        const heading = document.getElementById('dash-heading-mode');
+        const btnTransfer = document.getElementById('btn-tab-transfer');
+        const btnKnow = document.getElementById('btn-tab-know');
+
+        if (mode === 'transfer') {
+            container.innerHTML = dashboardViews.transfer;
+            heading.innerText = "MODE: Reporting Mode";
+            heading.className = "text-xs text-slate-400 font-mono";
+            btnTransfer.className = "py-2.5 px-4 text-xs font-bold rounded-lg transition-all bg-brand-500 text-slate-900";
+            btnKnow.className = "py-2.5 px-4 text-xs font-bold rounded-lg transition-all text-slate-400 hover:text-white";
+        } else {
+            container.innerHTML = dashboardViews.know;
+            heading.innerText = "MODE: Insight Mode (Mechanisms)";
+            heading.className = "text-xs text-brand-400 font-mono";
+            btnTransfer.className = "py-2.5 px-4 text-xs font-bold rounded-lg transition-all text-slate-400 hover:text-white";
+            btnKnow.className = "py-2.5 px-4 text-xs font-bold rounded-lg transition-all bg-brand-500 text-slate-900";
+        }
+    }
+
+    // --- Slide 4: Iceberg Explanations ---
+    const icebergLevels = [
+        {
+            level: "Level 1: Results",
+            title: "What is seen: Presentations, decisions, slides",
+            desc: "Clients, teammates, and stakeholders typically only inspect raw outputs. This can lead to a dangerous bias where people assume the work only requires beautiful deck design."
+        },
+        {
+            level: "Level 2: Visible Details",
+            title: "Data observations, superficial charts",
+            desc: "Reading simple metric columns from platforms. While these are details, they are easily visible to anybody with minor system access. They hold zero strategic moat."
+        },
+        {
+            level: "Level 3: Deep Understanding",
+            title: "Causal chains, structural interactions",
+            desc: "This is where real capability begins. You map the interdependencies between budget pressure, targeting caps, user-ad fatigue, and performance decay."
+        },
+        {
+            level: "Level 4: Raw Curiosity",
+            title: "Uncompromising investigation and questioning",
+            desc: "The absolute root of elite engineering and analysis. The obsession with tracking symptoms all the way to organizational architectures, algorithms, or consumer behaviors."
+        }
+    ];
+
+    function revealIcebergLevel(levelNo) {
+        const styles = {
+            active: {
+                border: "border-brand-500",
+                bg: "bg-brand-950/80",
+                label: "text-brand-400",
+                title: "text-white"
+            },
+            muted: {
+                border: "border-slate-800",
+                bg: "bg-slate-900/60",
+                label: "text-slate-500",
+                title: "text-slate-400"
+            }
+        };
+
+        for (let i = 1; i <= 4; i++) {
+            const el = document.getElementById(`iceberg-layer-${i}`);
+            const lbl = document.getElementById(`iceberg-lbl-${i}`);
+            const title = document.getElementById(`iceberg-title-${i}`);
+
+            if (i === levelNo) {
+                el.className = `cursor-pointer mx-auto border rounded-xl p-3 text-center transition-all duration-300 shadow-xl ${styles.active.border} ${styles.active.bg} scale-[1.03] shadow-brand-500/10 z-10`;
+                lbl.className = `text-[9px] font-mono tracking-wider block font-black ${styles.active.label}`;
+                title.className = `font-black text-xs sm:text-sm mt-0.5 ${styles.active.title}`;
+            } else {
+                el.className = `cursor-pointer mx-auto border rounded-xl p-3 text-center transition-all duration-300 hover:border-slate-700 hover:bg-slate-850/60 ${styles.muted.border} ${styles.muted.bg} scale-100 opacity-60`;
+                lbl.className = `text-[9px] font-mono tracking-wider block font-bold ${styles.muted.label}`;
+                title.className = `font-bold text-xs sm:text-sm mt-0.5 ${styles.muted.title}`;
+            }
+        }
+        
+        const data = icebergLevels[levelNo - 1];
+        if (data) {
+            document.getElementById('iceberg-detail-level').innerText = data.level;
+            document.getElementById('iceberg-detail-title').innerText = data.title;
+            document.getElementById('iceberg-detail-desc').innerText = data.desc;
+        }
+    }
+
+    // --- Slide 5: The 5 Whys Engine ---
+    function stepWhys() {
+        if (state.whysCounter < 5) {
+            state.whysCounter++;
+            const stepEl = document.getElementById(`whys-step-${state.whysCounter}`);
+            if (stepEl) {
+                stepEl.classList.remove('opacity-30');
+                stepEl.classList.add('opacity-100');
+            }
+            document.getElementById('whys-counter').innerText = `Step ${state.whysCounter} of 5`;
+        }
+        if (state.whysCounter === 5) {
+            document.getElementById('btn-next-why').classList.add('opacity-50', 'pointer-events-none');
+        }
+    }
+
+    function resetWhys() {
+        for (let i = 1; i <= 5; i++) {
+            const stepEl = document.getElementById(`whys-step-${i}`);
+            if (stepEl) {
+                stepEl.classList.add('opacity-30');
+                stepEl.classList.remove('opacity-100');
+            }
+        }
+        state.whysCounter = 0;
+        document.getElementById('whys-counter').innerText = `Step 0 of 5`;
+        document.getElementById('btn-next-why').classList.remove('opacity-50', 'pointer-events-none');
+    }
+
+    // --- Slide 6: Squirrel Metaphor ---
+    const squirrelSteps = [
+        {
+            title: "Step 1: Local Focus",
+            text: "The squirrel centers all mental capacity on clearing the immediate obstacle. If it tries to navigate the final rope while airborne over the first gap, it will slip. Solve what is directly ahead."
+        },
+        {
+            title: "Step 2: Understand the Mechanism",
+            text: "It carefully calculates gravity, materials, and rotating dynamics. It tests the bridge. Our teams must study local system dynamics deeply rather than applying blind force."
+        },
+        {
+            title: "Step 3: Keep Goal in Sight",
+            text: "The obstacles are navigated for one unified goal: the nut. Never adjust variables for the sake of adjustment—make sure every small detail serves the central macro-objective."
+        }
+    ];
+
+    function highlightSquirrelStep(stepNo) {
+        state.activeSquirrelStep = stepNo;
+        for (let i = 1; i <= 3; i++) {
+            const cir = document.getElementById(`squirrel-circle-${i}`);
+            if (i === stepNo) {
+                cir.className = "w-10 h-10 rounded-full bg-brand-500 border-2 border-brand-400 flex items-center justify-center text-xs font-bold text-slate-950 transition-colors mx-auto";
+            } else {
+                cir.className = "w-10 h-10 rounded-full bg-slate-950 border-2 border-slate-700 group-hover:border-brand-400 flex items-center justify-center text-xs font-bold text-slate-400 transition-colors mx-auto";
+            }
+        }
+        const panel = document.getElementById('squirrel-panel');
+        const data = squirrelSteps[stepNo - 1];
+        if (data) {
+            panel.innerHTML = `
+                <p class="text-xs text-brand-400 font-mono uppercase">${data.title}</p>
+                <p class="text-sm font-semibold text-slate-200 mt-1">${data.text}</p>
+            `;
+        }
+    }
+
+    // --- Slide 7: Pyramid details ---
+    const pyramidContent = {
+        objective: {
+            title: "The Objective Layer (Highest Impact)",
+            text: "The ultimate target state. Highly cohesive teams share absolute precision about exactly what game they are playing, and only manipulate variables that contribute directly to this layer."
+        },
+        detail: {
+            title: "The Critical Detail Layer",
+            text: "The few root variables that control over 80% of campaign outcome. True experts spend the majority of their analytical cycles testing, isolating, and polishing this level."
+        },
+        info: {
+            title: "The Information Layer",
+            text: "Processed data blocks. Average teams spend 90% of their operational capacities here, generating endless slide reviews of simple CTR charts without ever tracing the cause."
+        },
+        data: {
+            title: "The Data Layer",
+            text: "Raw metrics and characters sitting in database clusters. Unstructured and noisy. Important to collect, but absolutely useless without structural synthesis."
+        }
+    };
+
+    function selectPyramid(layer) {
+        const descDiv = document.getElementById('pyramid-desc');
+        const item = pyramidContent[layer];
+        if (item) {
+            descDiv.innerHTML = `
+                <h4 class="font-bold text-brand-400">${item.title}</h4>
+                <p class="text-slate-300 mt-1">${item.text}</p>
+            `;
+        }
+    }
+
+    // --- Slide 8 & 9: Retail Media Views ---
+    const retailViews = {
+        basic: `
+            <div class="p-4 bg-slate-950 rounded-xl border border-red-500/20 space-y-2">
+                <span class="text-[10px] text-red-400 font-mono block">REPRESENTATIVE REPORT CARD</span>
+                <div class="grid grid-cols-2 gap-4 text-xs">
+                    <div>
+                        <span class="text-slate-400 block">ROAS:</span>
+                        <strong class="text-slate-200 text-sm">+15% vs Last Period</strong>
+                    </div>
+                    <div>
+                        <span class="text-slate-400 block">Sales Revenue:</span>
+                        <strong class="text-slate-200 text-sm">+20% vs Last Period</strong>
+                    </div>
+                </div>
+                <p class="text-[11px] text-slate-400 leading-relaxed pt-2">
+                    ❌ This provides absolutely zero operational instructions. When your next campaign goes live, the team is forced to guess variables, leading to erratic performance drops.
+                </p>
+            </div>
+        `,
+        expert: `
+            <div class="p-4 bg-slate-950 rounded-xl border border-brand-500/30 space-y-3">
+                <span class="text-[10px] text-brand-400 font-mono block">SCALABLE RUN PLAYBOOK</span>
+                <div class="space-y-2 text-xs">
+                    <div class="p-2 bg-slate-900 rounded">
+                        <span class="text-brand-300 font-bold">1. Top-of-Search Ad Placements:</span>
+                        <p class="text-[11px] text-slate-400">Yielded 90% of total incremental conversions. Sideline side-bar placements immediately.</p>
+                    </div>
+                    <div class="p-2 bg-slate-900 rounded">
+                        <span class="text-brand-300 font-bold">2. Saturation Frequency Cap:</span>
+                        <p class="text-[11px] text-slate-400">Strict weekly target limit set at 3 exposures. ROAS drops 40% beyond 4 exposures.</p>
+                    </div>
+                    <div class="p-2 bg-slate-900 rounded">
+                        <span class="text-brand-300 font-bold">3. Incremental Segment targeting:</span>
+                        <p class="text-[11px] text-slate-400">Targeted brand-new-to-file customers exclusively. Removed past-purchasers list overlaps.</p>
+                    </div>
+                </div>
+                <p class="text-[11px] text-brand-400 leading-relaxed pt-1">
+                    ✅ This is a blueprint. Any junior manager can replicate this process with absolute surgical consistency. Performance scales reliably.
+                </p>
+            </div>
+        `
+    };
+
+    function setRetailView(mode) {
+        const container = document.getElementById('retail-content-area');
+        const btnBasic = document.getElementById('btn-retail-basic');
+        const btnExpert = document.getElementById('btn-retail-expert');
+
+        if (mode === 'basic') {
+            container.innerHTML = retailViews.basic;
+            btnBasic.className = "py-2 px-3 text-xs font-semibold rounded-lg bg-slate-850 text-white transition-all";
+            btnExpert.className = "py-2 px-3 text-xs font-semibold rounded-lg text-slate-400 hover:text-white transition-all";
+        } else {
+            container.innerHTML = retailViews.expert;
+            btnBasic.className = "py-2 px-3 text-xs font-semibold rounded-lg text-slate-400 hover:text-white transition-all";
+            btnExpert.className = "py-2 px-3 text-xs font-semibold rounded-lg bg-slate-850 text-white transition-all";
+        }
+    }
+
+    // --- Slide 10: Expert Duel Panel ---
+    const expertOutcomes = {
+        A: {
+            metric: "Superficial Metrics Mastery",
+            text: "Expert A can build 50 slides detailing daily platform shifts. However, during systemic campaign adjustments or cost fluctuations, they lack the diagnostic skill to trace failures. Decisions are based on guesswork."
+        },
+        B: {
+            metric: "Causal Mechanism Mastery",
+            text: "Expert B knows that tracking incremental sales requires strict control cohorts, frequency locks, and placement parameters. They make fewer decisions but their adjustments scale with maximum stability."
+        }
+    };
+
+    function selectExpert(type) {
+        const cardA = document.getElementById('expert-card-a');
+        const cardB = document.getElementById('expert-card-b');
+        const panel = document.getElementById('expert-panel');
+
+        if (type === 'A') {
+            cardA.className = "cursor-pointer group p-4 rounded-2xl bg-slate-950 border-2 border-red-500/50 transition-all text-center space-y-3 shadow-lg shadow-red-500/10";
+            cardB.className = "cursor-pointer group p-4 rounded-2xl bg-slate-950 border border-slate-800 hover:border-brand-500/30 transition-all text-center space-y-3";
+            
+            panel.innerHTML = `
+                <p class="text-xs text-red-400 font-mono uppercase">${expertOutcomes.A.metric}</p>
+                <p class="text-xs text-slate-300 mt-1">${expertOutcomes.A.text}</p>
+            `;
+        } else {
+            cardB.className = "cursor-pointer group p-4 rounded-2xl bg-slate-950 border-2 border-brand-500/50 transition-all text-center space-y-3 shadow-lg shadow-brand-500/10";
+            cardA.className = "cursor-pointer group p-4 rounded-2xl bg-slate-950 border border-slate-800 hover:border-brand-500/30 transition-all text-center space-y-3";
+            
+            panel.innerHTML = `
+                <p class="text-xs text-brand-400 font-mono uppercase">${expertOutcomes.B.metric}</p>
+                <p class="text-xs text-slate-300 mt-1">${expertOutcomes.B.text}</p>
+            `;
+        }
+    }
+
+    // Initial load setup
+    window.onload = function () {
+        setDashboardView('transfer');
+        revealIcebergLevel(1);
+        highlightSquirrelStep(1);
+        setRetailView('basic');
+        selectExpert('B');
+    };
+</script>
+
+</body>
+</html>
